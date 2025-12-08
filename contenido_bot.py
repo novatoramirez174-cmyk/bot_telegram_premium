@@ -9,7 +9,7 @@ from telegram.ext import (
 # CONFIGURACIÓN
 # ===============================
 
-TOKEN = "8513088038:AAGIOeav5cY1VC60t8aSukZGdYDmXHIUwGQ"
+TOKEN = "8513088038:AAESWELG-brpcZTl0UYuHBZlwkhpx9fbc2I"
 
 PRECIO_FOTO = "3.000 COP"
 PRECIO_VIDEO = "5.000 COP"
